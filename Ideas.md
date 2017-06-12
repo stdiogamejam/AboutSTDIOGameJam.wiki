@@ -28,6 +28,8 @@ You can get ideas from the following:
 
 Note: Please do not remove ideas from the list if you implement this game. Rather, game jammers should check the current year's game jam repo to see which projects that other teams are working on. We want a diverse set of game programs for new programmers to study.
 
+* Abacus Simulator - A simulation of an abacus, which can be used to teach the user how to use a real abacus. https://en.wikipedia.org/wiki/Abacus
+
 * Blackjack - A card game. https://en.wikipedia.org/wiki/Blackjack
 
 * Cabo - A card game where players try to remember which cards they and other players have. http://treyhunner.com/2015/06/cabo-card-game/
