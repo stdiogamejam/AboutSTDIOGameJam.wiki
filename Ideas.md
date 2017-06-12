@@ -24,6 +24,14 @@ You can get ideas from the following:
 
 * List of puzzle types https://en.wikipedia.org/wiki/Puzzle#Types
 
+* List of game mechanics https://en.wikipedia.org/wiki/Game_mechanics
+
+* 49 Ideas for Game Clones blog post http://inventwithpython.com/blog/2012/02/20/i-need-practice-programming-49-ideas-for-game-clones-to-code/
+
+* Random game mechanic mixer: https://inventwithpython.com/blog/2012/07/30/need-a-game-idea-a-list-of-game-mechanics-and-a-random-mechanic-mixer/
+
+* 300 Mechanics blog post http://www.squidi.net/three/index.php
+
 # List of Ideas
 
 Note: Please do not remove ideas from the list if you implement this game. Rather, game jammers should check the current year's game jam repo to see which projects that other teams are working on. We want a diverse set of game programs for new programmers to study.
