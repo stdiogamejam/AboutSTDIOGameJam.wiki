@@ -50,6 +50,8 @@ Note: Please do not remove ideas from the list if you implement this game. Rathe
 
 * Hare and the Hounds (and variations) - A game where one player tries to evade another player. https://en.wikipedia.org/wiki/Hare_games
 
+* Shield (Hare and the Hounds variant) - A game where the player can move up/down/left/right and hold a shield up/down/left/right of themselves. On each turn they can move or redirect shield while monsters move towards them, including around objects in the level. Player must plan out to have the shield in the proper place when monster hits them to defeat the monster.
+
 * Inkblot - An art program that creates random blobby shapes. http://atariarchives.org/morebasicgames/showpage.php?page=73
 
 * Leet Speek Translator - A program that turns text 1n+0 +3xt l1]<3 +h15. https://en.wikipedia.org/wiki/Leet
