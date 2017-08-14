@@ -32,6 +32,8 @@ You can get ideas from the following:
 
 * 300 Mechanics blog post http://www.squidi.net/three/index.php
 
+* Old BASIC programming books: http://atariarchives.org/basicgames/ and http://atariarchives.org/morebasicgames/
+
 # List of Ideas
 
 Note: Please do not remove ideas from the list if you implement this game. Rather, game jammers should check the current year's game jam repo to see which projects that other teams are working on. We want a diverse set of game programs for new programmers to study.
