@@ -1,3 +1,5 @@
+FULL INFORMATION AT [https://www.themade.org/stdio-game-jam-2017/](https://www.themade.org/stdio-game-jam-2017/)
+
 This page lists ideas for STDIO games to make. These games can be made in any language. Please add new ideas, but list them in alphabetical order. Include a link to detailed rules for that game and (if available) a video of example game play.
 
 Remember: Games should fit under 256 lines of code. If an AI opponent is too much of a challenge, consider making it a 2-player game instead. Also, you can always check out the current and previous game jam repos for games and reimplement them in another programming language.
